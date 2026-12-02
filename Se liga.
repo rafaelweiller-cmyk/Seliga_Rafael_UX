@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educação Financeira: Investimentos Básicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU DE ACESSIBILIDADE -->
+    <nav class="barra-acessibilidade" aria-label="Controles de acessibilidade">
+        <button id="btnAumentaTexto" class="botao-controle" title="Aumentar texto">
+            A+ <span class="texto-botao">Aumentar</span>
+        </button>
+        <button id="btnDiminuiTexto" class="botao-controle" title="Diminuir texto">
+            A- <span class="texto-botao">Diminuir</span>
+        </button>
+        <button id="btnVoz" class="botao-controle btn-voz" title="Ouvir ou pausar leitura da página">
+            🔊 <span class="texto-botao">Ouvir página</span>
+        </button>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL LIDO PELO LEITOR DE TELA -->
+    <main>
+        <!-- Início / Banner -->
+        <header class="banner">
+            <h1>Educação Financeira: Investimentos Básicos</h1>
+            <p>Aprenda a fazer o seu dinheiro trabalhar por você desde cedo e com segurança!</p>
+            <a href="#contato-ajuda" class="botao-ajuda">PRECISO DE AJUDA AGORA!</a>
+        </header>
+
+        <!-- MODAL DE AJUDA URGENTE -->
+        <div class="modal-fundo">
+            <section id="contato-ajuda" class="modal-conteudo">
+                <h2>O que fazer agora?</h2>
+                <p>Se você acha que caiu em um golpe financeiro ou recebeu uma oferta suspeita de investimento:</p>
+                <ol>
+                    <li><strong>Pare tudo o que está fazendo</strong> e não transfira nenhum valor.</li>
+                    <li><strong>Ligue para um familiar ou amigo de confiança</strong> para pedir uma segunda opinião.</li>
+                    <li><strong>Entre em contato com o seu banco</strong> usando apenas o número oficial atrás do seu cartão.</li>
+                    <li><strong>Registre um Boletim de Ocorrência</strong> na delegacia mais próxima ou pela internet.</li>
+                </ol>
+                <button class="botao-fechar">Fechar</button>
+            </section>
+        </div>
+
+        <div class="conteudo">
+            <section class="card">
+                <h2>O que é Investir?</h2>
+                <p>Investir é, basicamente, colocar o seu dinheiro em algum lugar (como um produto financeiro) para que ele renda juros e cresça com o tempo, em vez de deixar ele parado na conta corrente perdendo valor para a inflação.</p>
+            </section>
+
+            <div class="img-grid">
+                <div class="img-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="12" y1="1" x2="12" y2="23"></line>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                    </svg>
+                    <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=400&q=80" alt="Crescimento Financeiro - Planta crescendo com moedas">
+                    <span>Crescimento Financeiro</span>
+                </div>
+
+                <div class="img-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M19 5c-1.5 0-2.8 1.4-3 2-3.5-1.5-11-.3-11 5 0 1.8 0 3 2 4.5V20h4v-2h3v2h4v-3.5c1-.5 1.5-1 2-2 1-2 .5-3.5 0-4.5-.2-.6-1.5-2-3-2z"></path>
+                        <circle cx="16" cy="11" r="1"></circle>
+                    </svg>
+                    <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=400&q=80" alt="Reserva e Poupança - Porquinho cofre com moedas">
+                    <span>Reserva &amp; Poupança</span>
+                </div>
+
+                <div class="img-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="20" x2="18" y2="10"></line>
+                        <line x1="12" y1="20" x2="12" y2="4"></line>
+                        <line x1="6" y1="20" x2="6" y2="14"></line>
+                    </svg>
+                    <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=400&q=80" alt="Análise de Mercado - Gráficos financeiros">
+                    <span>Análise de Mercado</span>
+                </div>
+            </div>
+
+            <section class="card">
+                <h2>Os Principais Tipos para Começar</h2>
+                <ul>
+                    <li><strong>Renda Fixa:</strong> É mais segura. Você "empresta" dinheiro para o banco ou para o governo em troca de um rendimento previsível (Ex: Tesouro Direto, CDB).</li>
+                    <li><strong>Renda Variável:</strong> Tem mais risco, mas pode render mais. O retorno depende do mercado (Ex: Ações de empresas, Fundos Imobiliários).</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>A Regra de Ouro: Reserva de Emergência</h2>
+                <p>Antes de pensar em ganhar muito dinheiro, guarde um valor equivalente a 6 meses dos seus gastos em um investimento seguro e de fácil saque (alta liquidez). Isso te protege de imprevistos!</p>
+            </section>
+
+            <!-- SEÇÃO DE DIREITOS DIGITAIS (LGPD, MARCO CIVIL E CDC) -->
+            <section id="direitos" class="caixa-direitos">
+                <h2>Seus Direitos e Segurança Digital</h2>
+                <p>Ao investir e usar aplicativos financeiros na internet, leis brasileiras como a <strong>LGPD (Lei Geral de Proteção de Dados)</strong>, o <strong>Marco Civil da Internet</strong> e o <strong>Código de Defesa do Consumidor</strong> protegem você:</p>
+                <ul>
+                    <li><strong>Proteção de Dados (LGPD):</strong> Bancos e corretoras devem proteger seu CPF, senhas e dados bancários, não podendo compartilhá-los sem sua autorização.</li>
+                    <li><strong>Privacidade e Segurança (Marco Civil):</strong> Suas transações e comunicações digitais são sigilosas e protegidas por lei.</li>
+                    <li><strong>Direito à Informação Clara (CDC):</strong> Toda instituição financeira é obrigada a informar claramente os riscos, taxas e prazos antes de você investir.</li>
+                    <li><strong>Atenção a Golpes:</strong> Desconfie de promessas de lucro rápido e garantido via Pix ou links enviados por mensagens.</li>
+                </ul>
+            </section>
+
+            <section class="reactions-container">
+                <h3>O que achou do conteúdo? Reaja aqui:</h3>
+                <button class="reaction-button" data-tipo="curioso" aria-label="Reagir com curioso">🧐 <span id="count-curioso">0</span></button>
+                <button class="reaction-button" data-tipo="foguete" aria-label="Reagir com foguete">🚀 <span id="count-foguete">0</span></button>
+                <button class="reaction-button" data-tipo="dinheiro" aria-label="Reagir com dinheiro">💸 <span id="count-dinheiro">0</span></button>
+            </section>
+        </div>
+
+        <footer>
+            <p>Desenvolvido por um estudante do 2º Ano do Ensino Médio \ Rafael F Weiller - 2026</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
